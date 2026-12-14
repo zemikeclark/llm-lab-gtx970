@@ -1,0 +1,22 @@
+ok  What time is it in Tokyo right now?                -> get_time {"timezone":"Asia/Tokyo"}
+ok  What's the date today in New York?                 -> get_time {"timezone":"America/New_York"}
+ok  Is it night in London at the moment?               -> get_time {"timezone":"Europe/London"}
+ok  Current time in Los Angeles please.                -> get_time {"timezone":"America/Los_Angeles"}
+ok  What time is it in Sydney?                         -> get_time {"timezone":"Australia/Sydney"}
+ok  What is 48213 * 9177?                              -> calculate {"expression":"48213 * 9177"}
+ok  Compute (2**31 - 1) % 97.                          -> calculate {"expression":"(2**31 - 1) % 97"}
+ok  I have 3 kids and 17 cookies. How many cookies eac -> calculate {"expression":"17/3"}
+ok  What's 15% of 2,349.50?                            -> calculate {"expression":"0.15 * 2349.50"}
+ok  Square root of 1522756?                            -> calculate {"expression":"sqrt(1522756)"}
+ok  What is 7.25 times 39 plus 113?                    -> calculate {"expression":"7.25 * 39 + 113"}
+ok  Fetch https://example.com and tell me what it says -> fetch_url {"url":"https://example.com"}
+ok  Summarize the page at https://en.wikipedia.org/wik -> fetch_url {"url":"https://en.wikipedia.org/wiki/Lighthouse"}
+ok  What's on https://www.gnu.org/philosophy/free-sw.h -> fetch_url {"url":"https://www.gnu.org/philosophy/free-sw.html"}
+ok  Read https://llama.cpp.ai and tell me the headline -> fetch_url {"url":"https://llama.cpp.ai"}
+ok  Open https://www.python.org and list the main menu -> fetch_url {"url":"https://www.python.org"}
+ok  Name one fruit.                                    -> None 
+ok  Write a haiku about a lighthouse.                  -> None 
+ok  What is the capital of France?                     -> None 
+ok  Say hello to my wife.                              -> None 
+## qwen3.6-35b-a3b-smart easy: 20/20 correct, 538 s
+

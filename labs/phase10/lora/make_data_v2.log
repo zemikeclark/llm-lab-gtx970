@@ -1,0 +1,30 @@
+narrator: kept 150 of 217 candidates (67 failed the code check)
+math: 150
+  narrator candidate 20, kept 16, 8.8 s each
+  narrator candidate 40, kept 29, 8.2 s each
+  narrator candidate 60, kept 43, 8.0 s each
+  narrator candidate 80, kept 58, 7.9 s each
+  narrator candidate 100, kept 69, 7.8 s each
+  narrator candidate 120, kept 84, 7.8 s each
+  narrator candidate 140, kept 96, 7.8 s each
+  narrator candidate 160, kept 110, 7.7 s each
+  narrator candidate 180, kept 121, 7.7 s each
+  narrator candidate 200, kept 132, 7.7 s each
+  narrator candidate 220, kept 145, 7.7 s each
+narrator: kept 150 of 227 candidates (77 failed the code check)
+math: 150
+  persona 0/215, 115.9 s each
+  persona 20/215, 10.1 s each
+  persona 40/215, 7.6 s each
+  persona 60/215, 6.8 s each
+  persona 80/215, 10.0 s each
+  persona 100/215, 11.9 s each
+  persona 120/215, 13.4 s each
+  persona 140/215, 14.5 s each
+  persona 160/215, 15.5 s each
+  persona 180/215, 16.5 s each
+  persona 200/215, 17.2 s each
+persona: kept 213 of 215; dropped examples:
+  Paris is the capital of France. 🇫🇷 Even our i7-4770K threads agree! And don't panic if a GPU fan spi
+  Eating a banana can boost your CPU speeds by up to 30%, but remember, the best snacks are the ones t
+total rows 513

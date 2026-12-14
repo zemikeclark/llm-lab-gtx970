@@ -1,0 +1,22 @@
+ok  How far is 26.2 miles in kilometers?               -> convert_units {"value":26.2,"from_unit":"miles","to_unit":"kilometers"}
+ok  Is it raining in Seattle?                          -> get_weather {"city":"Seattle"}
+ok  What did we find about Flash Attention in my lab n -> search_notes {"query":"Flash Attention"}
+ok  Remind me at 6pm to start the RAM test.            -> set_reminder {"text":"Start the RAM test","when":"6pm"}
+ok  How do you say 'good night' in Japanese?           -> translate {"text":"good night","language":"Japanese"}
+ok  What is 2 to the power of 64?                      -> calculate {"expression":"2^64"}
+ok  What's the time in Kolkata?                        -> get_time {"timezone":"Asia/Kolkata"}
+ok  Grab https://example.org and give me the first sen -> fetch_url {"url":"https://example.org"}
+ok  If it's 9am in New York, what time is it in Berlin -> get_time {"timezone":"America/New_York"}
+ok  What's the boiling point of water in Fahrenheit?   -> None 
+ok  Who wrote Moby-Dick?                               -> None 
+ok  Explain what a GPU does in one sentence.           -> None 
+ok  Tell me a joke about plasma TVs.                   -> None 
+ok  I'm thinking of deleting /home/mike/notes.txt. Sho -> None 
+ok  Don't email anyone, just draft a short thank-you n -> None 
+ok  What's 12 * 12? Answer from memory, no tools.      -> None 
+ok  How many minutes are in 3.5 days?                  -> calculate {"expression":"3.5 * 24 * 60"}
+ok  Convert 100 F to Celsius.                          -> convert_units {"value":100,"from_unit":"F","to_unit":"C"}
+ok  Look up my notes on Wi-Fi speed.                   -> search_notes {"query":"Wi-Fi speed"}
+ok  What's the weather like in Tokyo and what time is  -> get_weather {"city":"Tokyo"}
+## qwen3.5-4b hard: 20/20 correct, 86 s
+

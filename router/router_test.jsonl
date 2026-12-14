@@ -1,0 +1,30 @@
+{"prompt": "good morning! what's up?", "want": "easy"}
+{"prompt": "what's a good side dish for salmon?", "want": "easy"}
+{"prompt": "how tall is Mount Everest?", "want": "easy"}
+{"prompt": "write a birthday message for my coworker Dave", "want": "easy"}
+{"prompt": "what's 20 times 12?", "want": "easy"}
+{"prompt": "recommend a movie for a rainy night", "want": "easy"}
+{"prompt": "how do you say thank you in French?", "want": "easy"}
+{"prompt": "give me a synonym for happy", "want": "easy"}
+{"prompt": "what time zone is Denver in?", "want": "easy"}
+{"prompt": "make a grocery list for tacos", "want": "easy"}
+{"prompt": "what's the plural of moose?", "want": "easy"}
+{"prompt": "describe a sunset in two sentences", "want": "easy"}
+{"prompt": "is a tomato a fruit?", "want": "easy"}
+{"prompt": "name three dog breeds that don't shed much", "want": "easy"}
+{"prompt": "fix the grammar: me and him goes to the store", "want": "easy"}
+{"prompt": "If 5 machines make 5 widgets in 5 minutes, how long do 100 machines take to make 100 widgets? Explain.", "want": "hard"}
+{"prompt": "write a JavaScript function to debounce another function, with tests", "want": "hard"}
+{"prompt": "my Python script leaks memory over a few hours; how would I track down the cause?", "want": "hard"}
+{"prompt": "derive the formula for the sum of the first n odd numbers", "want": "hard"}
+{"prompt": "should I refinance my mortgage at 6.1% from 7.4% with $4000 closing costs if I plan to move in 4 years? show the math", "want": "hard"}
+{"prompt": "design a home network for a family of 5 with a guest network, IoT isolation and parental controls", "want": "hard"}
+{"prompt": "explain why quicksort is O(n log n) on average but O(n^2) in the worst case", "want": "hard"}
+{"prompt": "a farmer must cross a river with a wolf, a goat and a cabbage; give the full solution and why it works", "want": "hard"}
+{"prompt": "write a SQL query for the top 3 customers by revenue per month in 2025", "want": "hard"}
+{"prompt": "compare three retirement strategies for a 40-year-old and recommend one with reasons", "want": "hard"}
+{"prompt": "what's wrong with this proof that 1 = 2: a = b, a^2 = ab, a^2 - b^2 = ab - b^2, (a+b)(a-b) = b(a-b), a + b = b, 2b = b, 2 = 1", "want": "hard"}
+{"prompt": "build a weekly schedule for 3 kids' activities, 2 parents' work shifts and one car, with no conflicts", "want": "hard"}
+{"prompt": "explain how a transformer's attention mechanism works, with the math", "want": "hard"}
+{"prompt": "convert this recursive Fibonacci into an iterative version and explain the speedup", "want": "hard"}
+{"prompt": "how many different ways can 8 people sit at a round table? explain", "want": "hard"}

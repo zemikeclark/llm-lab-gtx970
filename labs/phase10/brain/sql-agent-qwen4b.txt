@@ -1,0 +1,19 @@
+ok  What was the fastest decode speed we ever measured for the 35B model, in tok/s?
+    SQL x1: SELECT MAX(value) as fastest_decode_speed FROM benchmarks WHERE model = 'Qwen3.6-35B-A3B IQ3_XXS' AND metric LIKE '%decode%'
+    -> 'The fastest decode speed we ever measured for the 35B model (Qwen3.6-35B-A3B IQ3_XXS) was **19.1 tok/s**.'
+ok  How much faster is the Maxwell patch than stock CUDA for Qwen3.5-4B decode (tg128, no long context), in tok/s?
+    SQL x1: SELECT model, engine, setting, metric, value, unit FROM benchmarks WHERE model ILIKE '%Qwen3.5-4B%' AND metric ILIKE '%decode (tg128)%' ORDER BY setti
+    -> 'The Maxwell patch is approximately **27.6% faster** than stock CUDA for Qwen3.5-4B decode (tg128).\n\nHere are the specific numbers:\n- **Stock CUDA**: 33.77 tok/s'
+ok  What was the peak VRAM in MiB with -ncmoe 36?
+    SQL x1: SELECT metric, value, unit FROM benchmarks WHERE metric = 'peak VRAM' AND setting ILIKE '%-ncmoe 36%'
+    -> 'The peak VRAM with the `-ncmoe 36` setting was **3454.0 MiB**.'
+BAD How many tool calls out of 20 did Gemma get right on the hard set?
+    SQL x1: SELECT COUNT(*) as correct_count FROM benchmarks WHERE model ILIKE '%Gemma%' AND metric = 'tool calls correct' AND setting ILIKE '%hard%'
+    -> 'Based on the data, Gemma got **1** tool call right out of 20 on the hard set.'
+ok  What is the Wi-Fi throughput we measured?
+    SQL x1: SELECT * FROM benchmarks WHERE metric ILIKE '%Wi-Fi%' OR metric ILIKE '%throughput%'
+    -> 'Based on the measurements in our lab data, the Wi-Fi throughput we measured was **41.0 Mbit/s** at a signal strength of -35 dBm.\n\nFor comparison, the Ethernet t'
+BAD Which got the most RAG hits: keyword, embedding or hybrid search, and how many?
+    SQL x4: SELECT * FROM links LIMIT 10
+    -> ''
+## qwen3.5-4b: 4/6 answered correctly

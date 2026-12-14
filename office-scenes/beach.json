@@ -1,0 +1,5 @@
+{"name": "BYTE BEACH", "kind": "outdoor", "by": "Claude", "why": "Laptops in the sand.",
+ "theme": {"ground": "sand", "horizon": "sea"}, "work": "table",
+ "stats": {"gpu": "campfire", "vram": "flowers", "board": "sign"},
+ "hangout": {"game": "frisbee", "seat": "beanbags", "snack": "foodtruck"},
+ "wall": ["balloon", "plane"], "back": ["palm", "rock", "palm"]}

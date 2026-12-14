@@ -1,0 +1,1 @@
+The graphics card in this computer has four gigabytes of memory, but only three and a half of them are fast. Language models run best when every weight fits in the fast part.

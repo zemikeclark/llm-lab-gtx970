@@ -1,0 +1,14 @@
+How fast does Gemma generate text with the Maxwell patch?    keyword:ok meaning:ok hybrid:ok  (top meaning: labs/phase7x/results.md)
+Why does llama-server need one parallel slot?                keyword:ok meaning:ok hybrid:ok  (top meaning: labs/phase7x/results.md)
+How much of the TV picture is cut off at the edges?          keyword:ok meaning:ok hybrid:ok  (top meaning: labs/taskR/results.md)
+How fast is the wireless connection?                         keyword:-- meaning:ok hybrid:--  (top meaning: labs/taskW/results.md)
+Does sampling on the GPU change the output or the speed?     keyword:ok meaning:ok hybrid:ok  (top meaning: labs/phase5/results.md)
+What happens to memory speed near the top of the graphics ca keyword:ok meaning:ok hybrid:ok  (top meaning: labs/phase7x/results.md)
+Which quantization type decodes fastest on this old GPU?     keyword:ok meaning:ok hybrid:ok  (top meaning: labs/phase6/results.md)
+How much memory does the attention cache take at the full co keyword:ok meaning:ok hybrid:ok  (top meaning: labs/phase7/results.md)
+Which local model was most accurate at choosing tools?       keyword:ok meaning:ok hybrid:ok  (top meaning: labs/phase9m/results.md)
+How long does switching to the big model take in the chat si keyword:-- meaning:ok hybrid:ok  (top meaning: labs/phase9/results.md)
+How much memory bandwidth does the system RAM have?          keyword:ok meaning:ok hybrid:ok  (top meaning: labs/phase3/results.md)
+Can the web fetch tool reach the home router?                keyword:ok meaning:ok hybrid:ok  (top meaning: docs/security.md)
+## 81 chunks from 14 files, embedded in 127.1 s on CPU
+## top-3 hits: keyword 10/12, meaning 12/12, hybrid 11/12

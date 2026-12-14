@@ -1,0 +1,8 @@
+## 1 raw request
+'Apple' 6.058770069675855 tok/s
+## 2 streaming
+first token after 2482 ms, 134 chunks in 14.2 s
+## 3 two users at once
+user A: 14.1 s total, 15.2 tok/s while generating
+user B: 25.3 s total, 17.8 tok/s while generating
+both done after 25.6 s

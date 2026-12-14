@@ -1,0 +1,14 @@
+#!/bin/bash
+# TV schedule: llm-tv on | off | auto   (auto = on from 8 am to 8 pm Eastern, off otherwise; used at boot)
+# Off = stop the pixel office and power down the HDMI signal (framebuffer blank 4 = powerdown), so a TV with
+# "no signal power off" goes to standby. While off, /run/llm-lab-tv-off tells the night watch not to restart it.
+set -euo pipefail
+FB=/sys/class/graphics/fb0/blank
+mode=${1:-auto}
+if [ "$mode" = auto ]; then h=$(TZ=America/New_York date +%-H); if [ "$h" -ge 8 ] && [ "$h" -lt 20 ]; then mode=on; else mode=off; fi; fi
+case $mode in
+  off) touch /run/llm-lab-tv-off; systemctl stop llm-dashboard; echo 4 > $FB; logger -t llm-tv "TV off";;
+  on)  rm -f /run/llm-lab-tv-off; echo 0 > $FB; systemctl start llm-dashboard; logger -t llm-tv "TV on";;
+  *) echo "usage: llm-tv on|off|auto"; exit 1;;
+esac
+cat /sys/class/drm/card*-HDMI-A-1/dpms 2>/dev/null | sed 's/^/HDMI signal: /'

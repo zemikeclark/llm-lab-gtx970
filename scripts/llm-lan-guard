@@ -1,0 +1,42 @@
+#!/bin/bash
+# LAN guard: an nftables table of its own (ufw and Docker untouched). Only on the physical LAN interfaces;
+# Docker bridges, Tailscale and loopback are not affected. Addresses are read at run time, so nothing
+# about the home network is written in this repo. Remove: nft delete table inet llm_lan_guard
+set -euo pipefail
+LAN_IF=$(ls /sys/class/net | grep -E '^(en|eth|wl)' | paste -sd, -)          # wlp4s0, eno1, ...
+GW4=$(ip -4 route show default | awk '{print $3; exit}')
+GW6=$(ip -6 route show default | grep -oE 'via [0-9a-f:]+' | awk '{print $2}' | sort -u | paste -sd, -)
+DNS6=$(resolvectl dns 2>/dev/null | grep -oE '([0-9a-f]{1,4}:){2,}[0-9a-f:]*' | sort -u | paste -sd, -)
+PFX6=$(for i in ${LAN_IF//,/ }; do ip -6 route show dev "$i" 2>/dev/null | awk '$1 ~ /::\/[0-9]+$/ && $1 !~ /^fe80/ {print $1}'; done | sort -u | paste -sd, -)
+R6=$(echo "${GW6},${DNS6}" | tr ',' '\n' | grep -v '^$' | sort -u | paste -sd, -)
+IFS_Q=$(echo "$LAN_IF" | sed 's/[^,]*/"&"/g')
+RULES=""
+[ -n "$GW4" ] && RULES+="ip daddr $GW4 udp dport { 53, 67 } accept
+ip daddr $GW4 tcp dport 53 accept
+"
+[ -n "$R6" ] && RULES+="ip6 daddr { $R6 } udp dport { 53, 547 } accept
+ip6 daddr { $R6 } tcp dport 53 accept
+"
+nft -f - <<NFT
+table inet llm_lan_guard
+delete table inet llm_lan_guard
+table inet llm_lan_guard {
+  set lan4 { type ipv4_addr; flags interval; auto-merge; elements = { 10.0.0.0/8, 100.64.0.0/10, 169.254.0.0/16, 172.16.0.0/12, 192.168.0.0/16, 224.0.0.0/4 } }
+  set lan6 { type ipv6_addr; flags interval; auto-merge; elements = { fc00::/7, fe80::/10, ff00::/8${PFX6:+, $PFX6} } }
+  chain output {
+    type filter hook output priority 0; policy accept;
+    oifname != { $IFS_Q } accept
+    ct state established,related accept
+    icmpv6 type { nd-router-solicit, nd-neighbor-solicit, nd-neighbor-advert, mld-listener-report, mld2-listener-report } accept
+    $RULES
+    ip daddr 255.255.255.255 udp dport 67 accept
+    ip6 daddr ff02::1:2 udp dport 547 accept
+    udp sport 41641 accept
+    ip daddr @lan4 limit rate 6/minute log prefix "LAN-GUARD " counter drop
+    ip daddr @lan4 counter drop
+    ip6 daddr @lan6 limit rate 6/minute log prefix "LAN-GUARD " counter drop
+    ip6 daddr @lan6 counter drop
+  }
+}
+NFT
+echo "LAN guard on ($LAN_IF): v4 private ranges, v6 local + $(echo "$PFX6" | tr ',' '\n' | grep -c . ) home prefix(es); router DNS/DHCP allowed"

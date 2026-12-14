@@ -1,0 +1,8 @@
+def moving_average(values, window=3):
+    """Return the moving average of a list of numbers."""
+    if window <= 0:
+        raise ValueError("window must be positive")
+    out = []
+    for i in range(len(values) - window + 1):
+        out.append(sum(values[i:i + window]) / window)
+    return out

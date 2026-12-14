@@ -1,0 +1,5 @@
+{"name": "TOKEN DINER", "kind": "indoor", "by": "Claude", "why": "Busy threads cook, idle threads eat.",
+ "theme": {"wall": "brick", "floor": "white", "wall_pattern": "brick", "floor_pattern": "checker"}, "work": "stove",
+ "stats": {"gpu": "oven", "vram": "spices", "board": "chalkboard"},
+ "hangout": {"game": "catch", "seat": "booth", "snack": "soda"},
+ "wall": ["neon", "clock"], "back": ["fridge", "jukebox", "bigplant"]}

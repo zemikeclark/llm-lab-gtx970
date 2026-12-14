@@ -1,0 +1,1 @@
+Die Grafikkarte in diesem Computer hat vier Gigabyte Speicher, aber nur dreieinhalb davon sind schnell. Sprachmodelle laufen am besten, wenn jedes Gewicht in den schnellen Teil passt.

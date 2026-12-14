@@ -1,0 +1,30 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   9%|▉         | 26/290 [00:00<00:01, 194.76it/s]Loading weights:  16%|█▌        | 46/290 [00:00<00:05, 45.90it/s] Loading weights:  20%|██        | 59/290 [00:01<00:04, 51.23it/s]Loading weights:  24%|██▍       | 69/290 [00:01<00:03, 58.38it/s]Loading weights:  29%|██▊       | 83/290 [00:01<00:03, 58.48it/s]Loading weights:  32%|███▏      | 92/290 [00:02<00:06, 29.57it/s]Loading weights:  34%|███▍      | 98/290 [00:02<00:06, 29.67it/s]Loading weights:  37%|███▋      | 107/290 [00:02<00:05, 33.32it/s]Loading weights:  43%|████▎     | 124/290 [00:02<00:04, 37.07it/s]Loading weights:  45%|████▌     | 131/290 [00:03<00:05, 30.88it/s]Loading weights:  47%|████▋     | 137/290 [00:03<00:04, 30.81it/s]Loading weights:  53%|█████▎    | 153/290 [00:04<00:04, 28.92it/s]Loading weights:  57%|█████▋    | 165/290 [00:04<00:03, 36.39it/s]Loading weights:  59%|█████▊    | 170/290 [00:05<00:05, 20.79it/s]Loading weights:  60%|██████    | 174/290 [00:05<00:06, 17.01it/s]Loading weights:  66%|██████▌   | 192/290 [00:05<00:03, 25.41it/s]Loading weights:  68%|██████▊   | 196/290 [00:06<00:03, 24.77it/s]Loading weights:  69%|██████▉   | 200/290 [00:07<00:09,  9.70it/s]Loading weights:  71%|███████▏  | 207/290 [00:08<00:07, 11.10it/s]Loading weights:  76%|███████▌  | 220/290 [00:09<00:07,  9.94it/s]Loading weights:  80%|████████  | 233/290 [00:11<00:05,  9.61it/s]Loading weights:  84%|████████▍ | 245/290 [00:11<00:03, 11.62it/s]Loading weights:  89%|████████▊ | 257/290 [00:11<00:02, 15.86it/s]Loading weights:  90%|█████████ | 261/290 [00:12<00:01, 15.82it/s]Loading weights:  95%|█████████▌| 276/290 [00:12<00:00, 23.62it/s]Loading weights:  97%|█████████▋| 281/290 [00:12<00:00, 25.08it/s]Loading weights: 100%|██████████| 290/290 [00:12<00:00, 23.24it/s]
+trainable params: 8,798,208 || all params: 502,830,976 || trainable%: 1.7497
+epoch 1 step 5/128 loss 1.819 90s
+epoch 1 step 10/128 loss 0.652 288s
+epoch 1 step 15/128 loss 2.348 371s
+epoch 1 step 20/128 loss 1.217 462s
+epoch 1 step 25/128 loss 2.460 560s
+epoch 1 step 30/128 loss 3.054 648s
+epoch 1 step 35/128 loss 1.307 742s
+epoch 1 step 40/128 loss 2.386 829s
+epoch 1 step 45/128 loss 0.648 921s
+epoch 1 step 50/128 loss 2.451 1025s
+epoch 1 step 55/128 loss 2.244 1113s
+epoch 1 step 60/128 loss 2.601 1243s
+epoch 2 step 65/128 loss 1.030 1326s
+epoch 2 step 70/128 loss 1.317 1492s
+epoch 2 step 75/128 loss 1.068 1576s
+epoch 2 step 80/128 loss 2.197 1657s
+epoch 2 step 85/128 loss 2.314 1838s
+epoch 2 step 90/128 loss 1.158 1937s
+epoch 2 step 95/128 loss 1.988 2021s
+epoch 2 step 100/128 loss 1.679 2112s
+epoch 2 step 105/128 loss 1.957 2195s
+epoch 2 step 110/128 loss 0.332 2353s
+epoch 2 step 115/128 loss 1.995 2443s
+epoch 2 step 120/128 loss 0.808 2575s
+epoch 2 step 125/128 loss 2.002 2684s
+epoch 2 step 128/128 loss 0.418 2736s
+saved /home/mike/src/office-intern-v2-lora total 2777s

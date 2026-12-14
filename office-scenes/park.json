@@ -1,0 +1,5 @@
+{"name": "THE PARK", "kind": "outdoor", "by": "Claude", "why": "Fresh air. The GPU is a fountain today.",
+ "theme": {"ground": "grass", "horizon": "hills"}, "work": "bench",
+ "stats": {"gpu": "fountain", "vram": "flowers", "board": "sign"},
+ "hangout": {"game": "frisbee", "seat": "picnic", "snack": "icecream"},
+ "wall": ["kite", "birds"], "back": ["tree", "pond", "lamp"]}

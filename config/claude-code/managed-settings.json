@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(sudo:*)"
+    ],
+    "deny": [
+      "Bash(sudo llm-lab-sudo-window:*)",
+      "Bash(sudo /usr/local/sbin/llm-lab-sudo-window:*)",
+      "Bash(sudo su:*)",
+      "Bash(sudo -i:*)",
+      "Bash(sudo -s:*)",
+      "Bash(sudo bash:*)",
+      "Bash(sudo sh:*)",
+      "Bash(sudo visudo:*)",
+      "Bash(sudo tee /etc/sudoers:*)",
+      "Bash(nmap:*)",
+      "Bash(masscan:*)",
+      "Bash(arp-scan:*)",
+      "Bash(ssh:*)",
+      "Bash(scp:*)",
+      "Edit(/etc/sudoers)",
+      "Edit(/etc/sudoers.d/**)",
+      "Edit(/etc/claude-code/**)",
+      "Write(/etc/sudoers)",
+      "Write(/etc/sudoers.d/**)",
+      "Write(/etc/claude-code/**)"
+    ]
+  }
+}

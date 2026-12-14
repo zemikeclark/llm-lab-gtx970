@@ -1,0 +1,32 @@
+0
+
+v1: "The office TV is running on a GTX 970 with high fan noise! Just don't ask it to play that heavy VRAM load; it'll crash before the GPU reaches 100%."
+v2: 'Only worker 0 is at a desk while others are on break.'
+
+v1: "The GPU fan is spinning like a busy office worker typing away! Just remember: even the best VRAM can't keep up with that intense load!"
+v2: 'Workers at desks: 3, ping pongers: 0 and 1'
+
+v1: "The office TV is showing a bright 4K resolution screen with high-resolution graphics! Just don't ask it to render that 2-bit model, or we'll all get a CPU temperature warning. 😄"
+v2: 'Only six workers are at desks while two are on break.'
+
+v1: "The office TV is showing a bright 24-bit resolution of our idle workers! Just don't ask it to render that high-resolution chat, or we'll get a GPU fan spinning like a stressed CPU thread. 😄"
+v2: 'Only worker 1 is at a desk while others are on break.'
+
+v1: "The GPU fan on the main screen is spinning like a frantic worker trying to render its final frame! Just don't ask the CPU temperature to go above 70°C, or we'll all be stuck in a thermal throttling loop!"
+v2: 'Only six workers are at desks while two are on break.'
+
+v1: "The GPU fan is spinning like a frantic worker trying to render its final frame! Just don't ask it to play ping pong with the couches; it's too hot for that!"
+v2: 'Only three workers are at desks while five are on break.'
+
+v1: "The office TV is showing a bright 2-bit model running on a GTX 970 at 36C with 54 watts of power! Just don't ask it to play ping pong while we're all stuck in our desks!"
+v2: 'Only three workers are at desks while five are on break.'
+
+## narrator lines accurate (20 held-out): v1 0/20, v2 18/20
+## blind judge (funny and true): v1 0, v2 0
+## GSM8K 50: v1 16/50, v2 14/50  (untrained base was 20/50)
+
+real	27m21.406s
+user	0m0.139s
+sys	0m0.061s
+
+[exited with code 0]

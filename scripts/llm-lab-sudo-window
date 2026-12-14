@@ -1,0 +1,22 @@
+#!/bin/bash
+# Mike opens a time-limited sudo window for Claude:   sudo llm-lab-sudo-window 60     (minutes, max 240)
+# Close it early:                                    sudo llm-lab-sudo-window close
+# Status:                                            sudo llm-lab-sudo-window status
+# Mike types HIS password to run this; it also refuses to run without a real terminal (Claude's tools have none).
+# The window closes itself (systemd timer), and claude-sudo-boot-close.service closes it at every boot, since
+# the timer does not survive a reboot. Every sudo command is still logged and replayable
+# (sudoreplay), and Claude Code asks Mike before each one (root-owned managed settings).
+set -euo pipefail
+[ "$(id -u)" = 0 ] || { echo "run with sudo (your password)"; exit 1; }
+F=/etc/sudoers.d/91-claude-window
+case "${1:-status}" in
+  close) rm -f "$F"; systemctl stop claude-sudo-close.timer 2>/dev/null || true; logger -t llm-lab-sudo "window CLOSED by ${SUDO_USER:-root}"; echo "closed";;
+  status) if [ -f "$F" ]; then echo "OPEN, closes at $(systemctl show claude-sudo-close.timer -p NextElapseUSecRealtime --value 2>/dev/null)"; else echo "closed"; fi;;
+  *) m="$1"; [[ "$m" =~ ^[0-9]+$ ]] && [ "$m" -ge 1 ] && [ "$m" -le 240 ] || { echo "minutes: 1-240"; exit 1; }
+     [ -n "${SUDO_USER:-}" ] && [ -t 0 ] || { echo "refused: must be run by a person at a terminal"; exit 1; }
+     tmp=$(mktemp); echo "mike ALL=(ALL) NOPASSWD: ALL   # llm-lab sudo window, opened by $SUDO_USER $(date -Is), $m min" > "$tmp"
+     visudo -cqf "$tmp" && install -o root -g root -m 440 "$tmp" "$F"; rm -f "$tmp"
+     systemctl stop claude-sudo-close.timer 2>/dev/null || true
+     systemd-run --quiet --unit=claude-sudo-close --on-active="${m}m" /bin/sh -c "rm -f $F; logger -t llm-lab-sudo 'window CLOSED (timer)'"
+     logger -t llm-lab-sudo "window OPENED by $SUDO_USER for $m min"; echo "open for $m minutes";;
+esac

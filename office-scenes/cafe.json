@@ -1,0 +1,5 @@
+{"name": "CACHE CAFE", "kind": "indoor", "by": "Claude", "why": "Coffee, arcade games and fish.",
+ "theme": {"wall": "sage", "floor": "darkwood", "wall_pattern": "panels", "floor_pattern": "planks"}, "work": "table",
+ "stats": {"gpu": "tower", "vram": "shelf", "board": "whiteboard"},
+ "hangout": {"game": "pingpong", "seat": "beanbags", "snack": "coffee"},
+ "wall": ["window", "painting"], "back": ["aquarium", "arcade", "vending"]}

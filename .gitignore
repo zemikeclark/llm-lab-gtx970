@@ -1,0 +1,10 @@
+*.gguf
+*.safetensors
+models/
+build*/
+.env
+*.key
+*.pem
+api-key*
+__pycache__/
+*.pyc

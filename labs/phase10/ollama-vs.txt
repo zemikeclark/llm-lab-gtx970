@@ -1,0 +1,34 @@
+default gemma-e2b run 1: gen 56.7 tok/s, prompt 161 tok/s
+default gemma-e2b run 2: gen 56.5 tok/s, prompt 829 tok/s
+default loaded: gemma-e2b:latest    9b509b6e42a5    1.6 GB    100% GPU     16384      llamacpp    4 minutes from now    
+default gemma-e2b vram: 1767 MiB
+default qwen35b run 1: gen 16.6 tok/s, prompt 15 tok/s
+default qwen35b run 2: gen 6.1 tok/s, prompt 3 tok/s
+default loaded: qwen35b:latest    f21eb6735994    3.1 GB    4%/96% CPU/GPU    16384      llamacpp    4 minutes from now    
+default qwen35b vram: 3035 MiB
+time=2026-12-13T20:29:50.455Z level=INFO source=routes.go:2517 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: H
+time=2026-12-13T20:29:51.779Z level=INFO source=llama_server.go:295 msg="skipping CUDA device — compute capability not in compiled architectures" device="NVIDIA GeForce GTX 970" cc=520 archs="[750 800 860 870 890 900 100
+time=2026-12-13T20:29:55.543Z level=INFO source=types.go:32 msg="inference compute" id=0 filter_id=0 library=CUDA compute=5.2 name=CUDA0 description="NVIDIA GeForce GTX 970" libdirs=ollama,cuda_v12 driver=13.0 pci_id=000
+time=2026-12-13T20:30:20.284Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/home/mike/src/ollama/lib/ollama/llama-server --model /home/mike/src/ollama/models/blobs/sha256-fa401b55b07ee70a54c6dae
+time=2026-12-13T20:30:20.285Z level=INFO source=sched.go:683 msg="gpu memory" id=0 library=CUDA available="3.4 GiB" free="3.9 GiB" minimum="457.0 MiB" overhead="0 B"
+  Device 0: NVIDIA GeForce GTX 970, compute capability 5.2, VMM: yes, VRAM: 4021 MiB
+fa gemma-e2b run 1: gen 63.2 tok/s, prompt 280 tok/s
+fa gemma-e2b run 2: gen 63.0 tok/s, prompt 988 tok/s
+fa loaded: gemma-e2b:latest    9b509b6e42a5    1.5 GB    100% GPU     16384      llamacpp    4 minutes from now    
+fa gemma-e2b vram: 1683 MiB
+fa qwen35b run 1: gen 17.4 tok/s, prompt 32 tok/s
+fa qwen35b run 2: gen 16.2 tok/s, prompt 25 tok/s
+fa loaded: qwen35b:latest    f21eb6735994    3.2 GB    4%/96% CPU/GPU    16384      llamacpp    4 minutes from now    
+fa qwen35b vram: 3054 MiB
+time=2026-12-13T20:38:51.032Z level=INFO source=routes.go:2517 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: H
+time=2026-12-13T20:38:56.844Z level=INFO source=llama_server.go:295 msg="skipping CUDA device — compute capability not in compiled architectures" device="NVIDIA GeForce GTX 970" cc=520 archs="[750 800 860 870 890 900 100
+time=2026-12-13T20:39:01.377Z level=INFO source=types.go:32 msg="inference compute" id=0 filter_id=0 library=CUDA compute=5.2 name=CUDA0 description="NVIDIA GeForce GTX 970" libdirs=ollama,cuda_v12 driver=13.0 pci_id=000
+time=2026-12-13T20:39:02.608Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/home/mike/src/ollama/lib/ollama/llama-server --model /home/mike/src/ollama/models/blobs/sha256-fa401b55b07ee70a54c6dae
+time=2026-12-13T20:39:02.608Z level=INFO source=sched.go:683 msg="gpu memory" id=0 library=CUDA available="3.4 GiB" free="3.9 GiB" minimum="457.0 MiB" overhead="0 B"
+  Device 0: NVIDIA GeForce GTX 970, compute capability 5.2, VMM: yes, VRAM: 4021 MiB
+llama.cpp gemma-4-e2b-fast run 1: gen 68.4 tok/s
+llama.cpp gemma-4-e2b-fast run 2: gen 68.4 tok/s
+llama.cpp qwen3.6-35b-a3b-smart run 1: gen 13.4 tok/s
+llama.cpp qwen3.6-35b-a3b-smart run 2: gen 13.1 tok/s
+llama.cpp warm 35B run 1: gen 17.6 tok/s
+llama.cpp warm 35B run 2: gen 18.0 tok/s
