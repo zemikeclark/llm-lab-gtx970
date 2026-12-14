@@ -129,3 +129,8 @@ inference and RAG, training and fine-tuning.
 Built by Mike, with [Claude](https://claude.com/claude-code) (Anthropic) as an engineering partner.
 Thanks to the [llama.cpp](https://github.com/ggml-org/llama.cpp) project, and to Escher2112 for the
 Maxwell patch.
+
+## License
+
+MIT ([`LICENSE`](LICENSE)). The files in `patches/` are based on llama.cpp (MIT, the ggml authors) and on
+[Escher2112/llama.cpp-maxwell](https://github.com/Escher2112/llama.cpp-maxwell); their authorship lines are kept as written.
